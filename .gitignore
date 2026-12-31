@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+native/wasapi_capture/bin/
+native/wasapi_capture/obj/
+tests/fixtures/sample_mixed_part*.mp3
+*.db
+*.db-wal
+*.db-shm
